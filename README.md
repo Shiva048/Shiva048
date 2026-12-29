@@ -6,7 +6,7 @@
 
 Software Engineer | Software Developer | AI Engineer
 
-Welcome to my GitHub profile! I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence from Ballari Institute of Technology and Management (BITM), Karnataka, India.
+Welcome to my GitHub profile! I'm a Computer Science and Engineering graduate with a specialization in Artificial Intelligence from Ballari Institute of Technology and Management (BITM), Karnataka, India.
 
 I'm passionate about Software Engineering, Application Development, Artificial Intelligence, and building intelligent solutions to solve real-world problems. I enjoy exploring emerging technologies, developing practical applications, and continuously expanding my technical knowledge.
 
