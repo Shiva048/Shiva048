@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" alt="Shiva Prasad K - Software Engineer">
+  <img src="./github-banner.png.jpeg" width="100%" alt="Shiva Prasad K - Software Engineer, Developer and AI Engineer">
 </p>
-
 
 👋 Hi, I'm Shiva Prasad K
 
